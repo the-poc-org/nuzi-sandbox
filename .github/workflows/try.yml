@@ -1,0 +1,8 @@
+name: try
+on: push
+jobs:
+  red:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo first line; echo the reason is here; exit 3
