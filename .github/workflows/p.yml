@@ -1,0 +1,8 @@
+on: [pull_request]
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          echo fine
