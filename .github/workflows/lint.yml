@@ -1,0 +1,8 @@
+on: [push]
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          for i in $(seq 1 3000); do echo "line $i"; done; exit 1
